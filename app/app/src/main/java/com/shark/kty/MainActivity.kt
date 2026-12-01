@@ -3070,6 +3070,7 @@ class MainActivity : ComponentActivity() {
             "6.12.38-android16-5-g844001fb8721-ab14552068-4k" to ExploitKind.CVE61238,
             "6.12.58-android16-6-g7704a1ae279b-ab15213644-4k" to ExploitKind.CVE61258,
             "6.12.58-android16-6-g7dd0640b94c9-abogki583693127-4k" to ExploitKind.CVE61258_X300PRO,
+            "6.12.58-android16-6-g925a103d123c-ab15898589-4k" to ExploitKind.CVE61258,
             "6.6.118-android15-8-g9bc34d5b0c79-abogki537459655-4k" to ExploitKind.CVE66118,
             "6.6.118-android15-8-gf72a02f47f4b-abogki551678766-4k" to ExploitKind.CVE66118,
             "6.6.118-android15-8-ge56cf6b09cca-ab15511674-4k" to ExploitKind.CVE66118,

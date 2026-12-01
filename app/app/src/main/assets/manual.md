@@ -118,7 +118,7 @@ other subcommands.
 ## Run Modes
 
 - **6.18.21** → `libk61821.so`; **6.12.69** → `libk61269.so` (the two OTA builds select the call site by uname).
-- **6.12.38 (PLR110)** → `libk61238.so`; **6.12.58 (PLZ110)** → `libk61258.so`.
+- **6.12.38 (PLR110)** → `libk61238.so`; **6.12.58 (PLZ110 / Find X9 OPG07)** → `libk61258.so` (the two OTA builds select the call site by uname).
 - **6.6.118 (PKJ110 / PKH110 / Pad, etc.)** → `libk66118.so` (the two OTA builds select the call site by uname); KMI android15-6.6.
 - **vivo X300 Pro (PD2502), verified 3/3** → `libv2502.so`; single release `6.12.58-android16-6-g7dd0640b94c9-abogki583693127-4k` (OriginOS 7 `17.1.13.6`). The chain plants root through the posix-cpu-timer UAF, clears `hooks_defend`'s notifier head, disables module signature enforcement, and finits the bundled KernelSU-Next 6.12 LKM with the 232-entry x300p symbol table (227 imports plus five extras). KernelSU-Next is the only manager. SUSFS and the Oplus-only toggles are not exposed; one run per boot. Verified on-device across 3/3 cold boots on 2026-12-02. It does **not** replay KernelSU boot stages automatically: after root, open KernelSU Next and soft reboot once (or enable "Soft reboot after rooting") to activate Vector, Zygisk and module mounts.
 - All of the above match by **exact `uname -r`**; when unmatched, tapping "One-Tap Jailbreak" immediately reports that the model is unsupported.
